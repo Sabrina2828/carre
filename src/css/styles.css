@@ -1,0 +1,19 @@
+/* Conservez ces lignes de css */
+
+@import url("https://web3.tim-momo.com/carre/styles.css");
+
+.back {
+  aspect-ratio: 5 / 7;
+}
+
+.carte {
+  aspect-ratio: 5 / 7;
+}
+
+:root {
+  --bs-danger: rgb(255, 0, 0)
+}
+
+flip {
+  transform: translateY(20px, 10px);
+}
